@@ -1,0 +1,6 @@
+{
+	"parent": "mchess:block/chess_chair",
+	"textures": {
+		"cushion": "minecraft:block/black_wool"
+	}
+}

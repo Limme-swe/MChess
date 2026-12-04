@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"P": "#minecraft:planks",
+		"G": "minecraft:glass"
+	},
+	"pattern": [
+		"PPP",
+		"PGP",
+		"PPP"
+	],
+	"result": {
+		"count": 4,
+		"id": "mchess:chess_display"
+	}
+}

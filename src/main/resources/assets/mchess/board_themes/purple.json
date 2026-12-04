@@ -1,0 +1,11 @@
+{
+	"name": "Purple",
+	"order": 40,
+	"light": {
+		"color": "#E9E1F2"
+	},
+	"dark": {
+		"color": "#8F74B8"
+	},
+	"frame": "#44345E"
+}

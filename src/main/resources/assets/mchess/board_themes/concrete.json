@@ -1,0 +1,15 @@
+{
+	"name": "Concrete",
+	"order": 170,
+	"light": {
+		"texture": "minecraft:textures/block/white_concrete.png",
+		"color": "#CFD5D6"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/gray_concrete.png",
+		"color": "#373A3E"
+	},
+	"frame": "#16181A",
+	"dots": "#59FFFFFF",
+	"coord_dark": "#CFD5D6"
+}

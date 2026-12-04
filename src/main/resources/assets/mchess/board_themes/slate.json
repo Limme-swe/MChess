@@ -1,0 +1,11 @@
+{
+	"name": "Slate",
+	"order": 60,
+	"light": {
+		"color": "#D5D8DC"
+	},
+	"dark": {
+		"color": "#7C8590"
+	},
+	"frame": "#33383F"
+}

@@ -1,0 +1,142 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"top": "mchess:block/chess_board_top",
+		"side": "mchess:block/chess_board_side",
+		"particle": "mchess:block/chess_board_side"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				0
+			],
+			"to": [
+				16,
+				1.5,
+				16
+			],
+			"faces": {
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#side"
+				},
+				"down": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#side",
+					"cullface": "down"
+				},
+				"north": {
+					"uv": [
+						0,
+						0,
+						16,
+						1.5
+					],
+					"texture": "#side",
+					"cullface": "north"
+				},
+				"south": {
+					"uv": [
+						0,
+						0,
+						16,
+						1.5
+					],
+					"texture": "#side",
+					"cullface": "south"
+				},
+				"west": {
+					"uv": [
+						0,
+						0,
+						16,
+						1.5
+					],
+					"texture": "#side",
+					"cullface": "west"
+				},
+				"east": {
+					"uv": [
+						0,
+						0,
+						16,
+						1.5
+					],
+					"texture": "#side",
+					"cullface": "east"
+				}
+			}
+		},
+		{
+			"from": [
+				1,
+				1.5,
+				1
+			],
+			"to": [
+				15,
+				2,
+				15
+			],
+			"faces": {
+				"up": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#top"
+				},
+				"north": {
+					"uv": [
+						0,
+						0,
+						16,
+						0.5
+					],
+					"texture": "#side"
+				},
+				"south": {
+					"uv": [
+						0,
+						0,
+						16,
+						0.5
+					],
+					"texture": "#side"
+				},
+				"west": {
+					"uv": [
+						0,
+						0,
+						16,
+						0.5
+					],
+					"texture": "#side"
+				},
+				"east": {
+					"uv": [
+						0,
+						0,
+						16,
+						0.5
+					],
+					"texture": "#side"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"W": "minecraft:white_wool",
+		"B": "minecraft:black_wool",
+		"S": "#minecraft:wooden_slabs"
+	},
+	"pattern": [
+		"WB",
+		"BW",
+		"SS"
+	],
+	"result": {
+		"count": 1,
+		"id": "mchess:chess_board"
+	}
+}

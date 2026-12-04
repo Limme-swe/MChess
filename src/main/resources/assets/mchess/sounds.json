@@ -1,0 +1,50 @@
+{
+	"sfx.move": {
+		"subtitle": "subtitles.mchess.move",
+		"sounds": [
+			"mchess:sfx/move"
+		]
+	},
+	"sfx.capture": {
+		"subtitle": "subtitles.mchess.capture",
+		"sounds": [
+			"mchess:sfx/capture"
+		]
+	},
+	"sfx.check": {
+		"subtitle": "subtitles.mchess.check",
+		"sounds": [
+			"mchess:sfx/check"
+		]
+	},
+	"sfx.notify": {
+		"subtitle": "subtitles.mchess.notify",
+		"sounds": [
+			"mchess:sfx/notify"
+		]
+	},
+	"sfx.victory": {
+		"subtitle": "subtitles.mchess.victory",
+		"sounds": [
+			"mchess:sfx/victory"
+		]
+	},
+	"sfx.defeat": {
+		"subtitle": "subtitles.mchess.defeat",
+		"sounds": [
+			"mchess:sfx/defeat"
+		]
+	},
+	"sfx.draw": {
+		"subtitle": "subtitles.mchess.draw",
+		"sounds": [
+			"mchess:sfx/draw"
+		]
+	},
+	"sfx.low_time": {
+		"subtitle": "subtitles.mchess.low_time",
+		"sounds": [
+			"mchess:sfx/low_time"
+		]
+	}
+}

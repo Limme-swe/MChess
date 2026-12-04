@@ -1,0 +1,13 @@
+{
+	"name": "Midnight",
+	"order": 70,
+	"light": {
+		"color": "#A9B4C6"
+	},
+	"dark": {
+		"color": "#4B5874"
+	},
+	"frame": "#1D2333",
+	"last_move": "#70E8C547",
+	"selected": "#8058A6FF"
+}

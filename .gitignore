@@ -1,0 +1,37 @@
+# gradle
+.gradle/
+.gradle-home/
+build/
+out/
+classes/
+
+# scratch / downloaded sources used while building assets
+.work/
+
+# ide
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+*.launch
+
+# os
+*.DS_Store
+Thumbs.db
+
+# fabric
+run/
+
+# java
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# release packages
+release/

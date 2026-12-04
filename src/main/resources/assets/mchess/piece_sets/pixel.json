@@ -1,0 +1,12 @@
+{
+	"name": "Pixel 16",
+	"order": 40,
+	"author": "therealqtpi",
+	"license": "AGPL-3.0-or-later",
+	"atlases": [
+		{
+			"size": 16,
+			"texture": "mchess:textures/pieces/pixel_16.png"
+		}
+	]
+}

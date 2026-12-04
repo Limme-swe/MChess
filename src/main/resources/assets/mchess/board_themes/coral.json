@@ -1,0 +1,11 @@
+{
+	"name": "Coral",
+	"order": 50,
+	"light": {
+		"color": "#F6E1CC"
+	},
+	"dark": {
+		"color": "#C86A55"
+	},
+	"frame": "#5E2C22"
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Green",
+	"order": 20,
+	"light": {
+		"color": "#EEEED2"
+	},
+	"dark": {
+		"color": "#769656"
+	},
+	"frame": "#3C4F2C"
+}

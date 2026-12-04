@@ -1,0 +1,11 @@
+{
+	"name": "Blue",
+	"order": 30,
+	"light": {
+		"color": "#DEE3E6"
+	},
+	"dark": {
+		"color": "#8CA2AD"
+	},
+	"frame": "#44535C"
+}

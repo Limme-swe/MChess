@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "mchess-test",
+	"version": "1.0.0",
+	"name": "MChess client tests",
+	"description": "Automated in-client tests for MChess. Not part of the released mod.",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"dev.mchess.test.MChessClientGameTest"
+		]
+	},
+	"depends": {
+		"mchess": "*"
+	}
+}

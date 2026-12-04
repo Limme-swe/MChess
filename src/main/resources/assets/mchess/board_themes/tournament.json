@@ -1,0 +1,11 @@
+{
+	"name": "Tournament",
+	"order": 80,
+	"light": {
+		"color": "#EFEFE3"
+	},
+	"dark": {
+		"color": "#2F6E4A"
+	},
+	"frame": "#17301F"
+}

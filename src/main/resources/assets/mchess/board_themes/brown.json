@@ -1,0 +1,11 @@
+{
+	"name": "Brown",
+	"order": 10,
+	"light": {
+		"color": "#F0D9B5"
+	},
+	"dark": {
+		"color": "#B58863"
+	},
+	"frame": "#4A3324"
+}

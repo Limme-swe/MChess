@@ -1,0 +1,20 @@
+{
+	"name": "Celtic",
+	"order": 70,
+	"author": "Maurizio Monge",
+	"license": "MIT",
+	"atlases": [
+		{
+			"size": 32,
+			"texture": "mchess:textures/pieces/celtic_32.png"
+		},
+		{
+			"size": 40,
+			"texture": "mchess:textures/pieces/celtic_40.png"
+		},
+		{
+			"size": 48,
+			"texture": "mchess:textures/pieces/celtic_48.png"
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"name": "Classic",
+	"order": 10,
+	"author": "Colin M.L. Burnett",
+	"license": "GPL-2.0-or-later",
+	"atlases": [
+		{
+			"size": 32,
+			"texture": "mchess:textures/pieces/cburnett_32.png"
+		},
+		{
+			"size": 40,
+			"texture": "mchess:textures/pieces/cburnett_40.png"
+		},
+		{
+			"size": 48,
+			"texture": "mchess:textures/pieces/cburnett_48.png"
+		}
+	]
+}

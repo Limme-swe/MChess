@@ -1,0 +1,6 @@
+{
+	"parent": "mchess:block/large_chess_board_part",
+	"textures": {
+		"top": "mchess:block/large_chess_board_top_6"
+	}
+}

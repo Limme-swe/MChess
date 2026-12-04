@@ -1,0 +1,49 @@
+{
+	"variants": {
+		"facing=north,side=none": {
+			"model": "mchess:block/chess_chair"
+		},
+		"facing=north,side=white": {
+			"model": "mchess:block/chess_chair_white"
+		},
+		"facing=north,side=black": {
+			"model": "mchess:block/chess_chair_black"
+		},
+		"facing=east,side=none": {
+			"model": "mchess:block/chess_chair",
+			"y": 90
+		},
+		"facing=east,side=white": {
+			"model": "mchess:block/chess_chair_white",
+			"y": 90
+		},
+		"facing=east,side=black": {
+			"model": "mchess:block/chess_chair_black",
+			"y": 90
+		},
+		"facing=south,side=none": {
+			"model": "mchess:block/chess_chair",
+			"y": 180
+		},
+		"facing=south,side=white": {
+			"model": "mchess:block/chess_chair_white",
+			"y": 180
+		},
+		"facing=south,side=black": {
+			"model": "mchess:block/chess_chair_black",
+			"y": 180
+		},
+		"facing=west,side=none": {
+			"model": "mchess:block/chess_chair",
+			"y": 270
+		},
+		"facing=west,side=white": {
+			"model": "mchess:block/chess_chair_white",
+			"y": 270
+		},
+		"facing=west,side=black": {
+			"model": "mchess:block/chess_chair_black",
+			"y": 270
+		}
+	}
+}

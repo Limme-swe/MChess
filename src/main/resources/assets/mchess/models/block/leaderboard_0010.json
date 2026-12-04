@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/orientable",
+	"textures": {
+		"particle": "mchess:block/leaderboard_side",
+		"top": "mchess:block/leaderboard_side",
+		"front": "mchess:block/leaderboard_front_0010",
+		"side": "mchess:block/leaderboard_side"
+	}
+}

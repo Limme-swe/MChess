@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "mchess",
+	"version": "${version}",
+	"name": "MChess",
+	"description": "Real chess in your world: board blocks for two players, a computer opponent, clocks, Chess960, leagues and tournaments, wall screens for spectators, pixel-art piece sets and recorded chess sounds.",
+	"authors": [
+		"MChess"
+	],
+	"license": "AGPL-3.0-or-later",
+	"icon": "assets/mchess/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.mchess.MChess"
+		],
+		"client": [
+			"dev.mchess.client.MChessClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

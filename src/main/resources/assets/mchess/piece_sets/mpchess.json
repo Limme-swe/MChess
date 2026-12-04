@@ -1,0 +1,20 @@
+{
+	"name": "Bold",
+	"order": 50,
+	"author": "Maxime Chupin",
+	"license": "GPL-3.0-or-later",
+	"atlases": [
+		{
+			"size": 32,
+			"texture": "mchess:textures/pieces/mpchess_32.png"
+		},
+		{
+			"size": 40,
+			"texture": "mchess:textures/pieces/mpchess_40.png"
+		},
+		{
+			"size": 48,
+			"texture": "mchess:textures/pieces/mpchess_48.png"
+		}
+	]
+}

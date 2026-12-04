@@ -1,0 +1,15 @@
+{
+	"name": "Lichess SFX",
+	"order": 20,
+	"sounds": {
+		"move": "mchess:sfx.move",
+		"capture": "mchess:sfx.capture",
+		"check": "mchess:sfx.check",
+		"game_start": "mchess:sfx.notify",
+		"game_end": "mchess:sfx.notify",
+		"victory": "mchess:sfx.victory",
+		"defeat": "mchess:sfx.defeat",
+		"draw": "mchess:sfx.draw",
+		"low_time": "mchess:sfx.low_time"
+	}
+}

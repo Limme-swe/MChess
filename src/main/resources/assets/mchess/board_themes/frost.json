@@ -1,0 +1,13 @@
+{
+	"name": "Frost",
+	"order": 130,
+	"light": {
+		"texture": "minecraft:textures/block/snow.png",
+		"color": "#F9FEFE"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/blue_ice.png",
+		"color": "#74A8FD"
+	},
+	"frame": "#2B4F8C"
+}

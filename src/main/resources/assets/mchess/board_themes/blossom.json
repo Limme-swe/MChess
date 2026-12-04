@@ -1,0 +1,13 @@
+{
+	"name": "Cherry Blossom",
+	"order": 160,
+	"light": {
+		"texture": "minecraft:textures/block/cherry_planks.png",
+		"color": "#E2B3AD"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/mangrove_planks.png",
+		"color": "#763631"
+	},
+	"frame": "#3C1A17"
+}

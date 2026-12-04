@@ -1,0 +1,20 @@
+{
+	"name": "Chessnut",
+	"order": 30,
+	"author": "Alexis Luengas",
+	"license": "Apache-2.0",
+	"atlases": [
+		{
+			"size": 32,
+			"texture": "mchess:textures/pieces/chessnut_32.png"
+		},
+		{
+			"size": 40,
+			"texture": "mchess:textures/pieces/chessnut_40.png"
+		},
+		{
+			"size": 48,
+			"texture": "mchess:textures/pieces/chessnut_48.png"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "Nether Fungus",
+	"order": 150,
+	"light": {
+		"texture": "minecraft:textures/block/warped_planks.png",
+		"color": "#2B6963"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/crimson_planks.png",
+		"color": "#653147"
+	},
+	"frame": "#20121A",
+	"last_move": "#80FFE066",
+	"dots": "#66FFFFFF",
+	"coord_light": "#BFE8E2",
+	"coord_dark": "#F3C6D6"
+}

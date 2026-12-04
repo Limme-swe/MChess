@@ -1,0 +1,13 @@
+{
+	"name": "Woodland Planks",
+	"order": 100,
+	"light": {
+		"texture": "minecraft:textures/block/birch_planks.png",
+		"color": "#C4B079"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/spruce_planks.png",
+		"color": "#735530"
+	},
+	"frame": "#3B2815"
+}

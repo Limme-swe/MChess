@@ -1,0 +1,10 @@
+{
+	"replace": false,
+	"values": [
+		"mchess:chess_board",
+		"mchess:large_chess_board",
+		"mchess:leaderboard",
+		"mchess:chess_chair",
+		"mchess:chess_display"
+	]
+}

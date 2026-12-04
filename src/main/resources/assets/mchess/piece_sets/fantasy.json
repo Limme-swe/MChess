@@ -1,0 +1,20 @@
+{
+	"name": "Fantasy",
+	"order": 60,
+	"author": "Maurizio Monge",
+	"license": "MIT",
+	"atlases": [
+		{
+			"size": 32,
+			"texture": "mchess:textures/pieces/fantasy_32.png"
+		},
+		{
+			"size": 40,
+			"texture": "mchess:textures/pieces/fantasy_40.png"
+		},
+		{
+			"size": 48,
+			"texture": "mchess:textures/pieces/fantasy_48.png"
+		}
+	]
+}

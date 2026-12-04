@@ -1,0 +1,13 @@
+{
+	"name": "Desert Sandstone",
+	"order": 120,
+	"light": {
+		"texture": "minecraft:textures/block/sandstone_top.png",
+		"color": "#E0D6AA"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/red_sandstone_top.png",
+		"color": "#B5621F"
+	},
+	"frame": "#5E3210"
+}

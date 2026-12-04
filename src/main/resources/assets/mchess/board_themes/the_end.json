@@ -1,0 +1,13 @@
+{
+	"name": "The End",
+	"order": 140,
+	"light": {
+		"texture": "minecraft:textures/block/end_stone_bricks.png",
+		"color": "#DAE0A2"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/purpur_block.png",
+		"color": "#AA7EAA"
+	},
+	"frame": "#4E2F4E"
+}

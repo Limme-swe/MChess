@@ -1,0 +1,13 @@
+{
+	"name": "Polished Stone",
+	"order": 110,
+	"light": {
+		"texture": "minecraft:textures/block/polished_diorite.png",
+		"color": "#C4C5C7"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/polished_andesite.png",
+		"color": "#848786"
+	},
+	"frame": "#3A3C3B"
+}

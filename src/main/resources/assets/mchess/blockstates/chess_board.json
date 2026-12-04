@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "mchess:block/chess_board"
+		},
+		"facing=east": {
+			"model": "mchess:block/chess_board",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "mchess:block/chess_board",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "mchess:block/chess_board",
+			"y": 270
+		}
+	}
+}

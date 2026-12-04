@@ -1,0 +1,20 @@
+{
+	"name": "Merida",
+	"order": 20,
+	"author": "Armando Hernandez Marroquin",
+	"license": "GPL-2.0-or-later",
+	"atlases": [
+		{
+			"size": 32,
+			"texture": "mchess:textures/pieces/merida_32.png"
+		},
+		{
+			"size": 40,
+			"texture": "mchess:textures/pieces/merida_40.png"
+		},
+		{
+			"size": 48,
+			"texture": "mchess:textures/pieces/merida_48.png"
+		}
+	]
+}

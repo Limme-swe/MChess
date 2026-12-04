@@ -1,0 +1,13 @@
+{
+	"name": "Weathered Copper",
+	"order": 180,
+	"light": {
+		"texture": "minecraft:textures/block/cut_copper.png",
+		"color": "#BF6B51"
+	},
+	"dark": {
+		"texture": "minecraft:textures/block/oxidized_cut_copper.png",
+		"color": "#508A6D"
+	},
+	"frame": "#2A3F33"
+}
